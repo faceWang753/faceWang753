@@ -8,6 +8,13 @@ years of banking software and data pipelines at ICBC, and an M.Eng. in AI/ML at 
 
 ## What I am building
 
+### [mcp-sql-probe](https://github.com/faceWang753/mcp-sql-probe)
+
+Checks whether an MCP server that runs SQL flags failed queries, holds its read-only mode,
+limits results and keeps queries off the database host. I ran it against 11 open-source
+servers on 2 December 2026: one passed every check with its documented settings, and the
+same server that failed seven checks failed one when connected as a least-privilege role.
+
 ### [txn-dq-checks](https://github.com/faceWang753/txn-dq-checks)
 
 A PostgreSQL "trap" database of 641 bank transactions with 26 planted errors, 12 text-to-SQL
