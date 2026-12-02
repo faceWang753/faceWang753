@@ -1,6 +1,7 @@
-# Mingyang (Ethan) Wang
+# Ethan Wang
 
-Data and AI engineer in Toronto. I build tools that give AI agents governed access to
+Data engineer in Toronto. At Blue Streak Electronics I am building a product-data
+lakehouse on Microsoft Fabric. I also build tools that give AI agents governed access to
 data, and tests that show where models and agent tools fail. Before that: three and a half
 years of banking software and data pipelines at ICBC, and an M.Eng. in AI/ML at McMaster
 (2025). I also evaluate finance-focused LLM responses on contract for Cohere.
@@ -39,16 +40,17 @@ Open, waiting on maintainers:
 - **Inspect AI** [PR #4801](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4801):
   `inspect score --from-scan` adds the results of a completed Inspect Scout scan to an eval
   log as scores. It addresses an issue a maintainer accepted.
-- **postgres-mcp** [#243](https://github.com/crystaldba/postgres-mcp/issues/243),
-  [#244](https://github.com/crystaldba/postgres-mcp/issues/244) and
-  [PR #245](https://github.com/crystaldba/postgres-mcp/pull/245): restricted mode has no row
-  cap, and failed queries are not flagged as tool errors. The PR fixes the second.
 - **Cohere North MCP SDK** [#60](https://github.com/cohere-ai/north-mcp-python-sdk/issues/60):
   the auth example says endpoints require authentication, but the default server accepts
   calls with no identity.
 
 Resolved:
 
+- **postgres-mcp** [PR #245](https://github.com/crystaldba/postgres-mcp/pull/245), merged:
+  `execute_sql` failures now come back with `isError: true`
+  ([#244](https://github.com/crystaldba/postgres-mcp/issues/244)). The row-cap proposal,
+  [#243](https://github.com/crystaldba/postgres-mcp/issues/243), is waiting on the
+  maintainer's agreement on direction.
 - **PydanticAI** [#7108](https://github.com/pydantic/pydantic-ai/issues/7108): I raised a
   regression concern about a trace-privacy fix. The fix's author found part of it wrong and
   part of it "a real bug we would have shipped", and fixed that part before
