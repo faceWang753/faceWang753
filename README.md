@@ -1,10 +1,9 @@
 # Ethan Wang
 
-Data engineer in Toronto. At Blue Streak Electronics I am building a product-data
-lakehouse on Microsoft Fabric. I also build tools that give AI agents governed access to
-data, and tests that show where models and agent tools fail. Before that: three and a half
-years of banking software and data pipelines at ICBC, and an M.Eng. in AI/ML at McMaster
-(2025). I also evaluate finance-focused LLM responses on contract for Cohere.
+Data engineer in Toronto. I build product-data lakehouses on Microsoft Fabric, tools that
+give AI agents governed access to data, and tests that show where models and agent tools
+fail. Before that: three and a half years of banking software and data pipelines. I also
+evaluate finance-focused LLM responses on contract.
 
 ## What I am building
 
